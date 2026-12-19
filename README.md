@@ -368,4 +368,8 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 | [0203-remove-linked-list-elements](https://github.com/DakshSaini5/Java-Dsa/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/DakshSaini5/Java-Dsa/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/DakshSaini5/Java-Dsa/tree/master/0234-palindrome-linked-list) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/DakshSaini5/Java-Dsa/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
