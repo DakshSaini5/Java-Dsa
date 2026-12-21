@@ -2,6 +2,7 @@ class Solution {
     public boolean checkValidString(String s) {
         Deque <Integer> openBracket = new ArrayDeque<>();
         Deque <Integer> star = new ArrayDeque<>();
+        
         if(s.isEmpty()) return false;
 
         for(int i = 0; i < s.length(); i++){
