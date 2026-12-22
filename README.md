@@ -262,6 +262,7 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 | [0678-valid-parenthesis-string](https://github.com/DakshSaini5/Java-Dsa/tree/master/0678-valid-parenthesis-string) |
 | [0709-to-lower-case](https://github.com/DakshSaini5/Java-Dsa/tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/DakshSaini5/Java-Dsa/tree/master/0796-rotate-string) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/DakshSaini5/Java-Dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/DakshSaini5/Java-Dsa/tree/master/1021-remove-outermost-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/DakshSaini5/Java-Dsa/tree/master/1108-defanging-an-ip-address) |
 | [1678-goal-parser-interpretation](https://github.com/DakshSaini5/Java-Dsa/tree/master/1678-goal-parser-interpretation) |
@@ -296,6 +297,7 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 | [0011-container-with-most-water](https://github.com/DakshSaini5/Java-Dsa/tree/master/0011-container-with-most-water) |
 | [0410-split-array-largest-sum](https://github.com/DakshSaini5/Java-Dsa/tree/master/0410-split-array-largest-sum) |
 | [0678-valid-parenthesis-string](https://github.com/DakshSaini5/Java-Dsa/tree/master/0678-valid-parenthesis-string) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/DakshSaini5/Java-Dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1903-largest-odd-number-in-string](https://github.com/DakshSaini5/Java-Dsa/tree/master/1903-largest-odd-number-in-string) |
 ## Heap (Priority Queue)
 |  |
@@ -339,6 +341,7 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 | [0143-reorder-list](https://github.com/DakshSaini5/Java-Dsa/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/DakshSaini5/Java-Dsa/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/DakshSaini5/Java-Dsa/tree/master/0678-valid-parenthesis-string) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/DakshSaini5/Java-Dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/DakshSaini5/Java-Dsa/tree/master/1021-remove-outermost-parentheses) |
 ## Linked List
 |  |
@@ -377,4 +380,5 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 | ------- |
 | [0020-valid-parentheses](https://github.com/DakshSaini5/Java-Dsa/tree/master/0020-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/DakshSaini5/Java-Dsa/tree/master/0678-valid-parenthesis-string) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/DakshSaini5/Java-Dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 <!---LeetCode Topics End-->
