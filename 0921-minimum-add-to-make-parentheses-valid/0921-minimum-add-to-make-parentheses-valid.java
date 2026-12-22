@@ -6,8 +6,6 @@ class Solution {
         int openingB = 0; // Unmatched '(' waiting for a matching ')'
         int closingB = 0; // Unmatched ')' that needs a preceding '('
 
-        Deque<Character> st = new ArrayDeque<>();
-
         if (s.isEmpty()) return 0;
 
         for (char ch : s.toCharArray()) {
