@@ -122,6 +122,7 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/DakshSaini5/Java-Dsa/tree/master/0005-longest-palindromic-substring) |
+| [0032-longest-valid-parentheses](https://github.com/DakshSaini5/Java-Dsa/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/DakshSaini5/Java-Dsa/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/DakshSaini5/Java-Dsa/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/DakshSaini5/Java-Dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -253,6 +254,7 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 | [0013-roman-to-integer](https://github.com/DakshSaini5/Java-Dsa/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/DakshSaini5/Java-Dsa/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/DakshSaini5/Java-Dsa/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/DakshSaini5/Java-Dsa/tree/master/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/DakshSaini5/Java-Dsa/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/DakshSaini5/Java-Dsa/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/DakshSaini5/Java-Dsa/tree/master/0205-isomorphic-strings) |
@@ -339,6 +341,7 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/DakshSaini5/Java-Dsa/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/DakshSaini5/Java-Dsa/tree/master/0032-longest-valid-parentheses) |
 | [0143-reorder-list](https://github.com/DakshSaini5/Java-Dsa/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/DakshSaini5/Java-Dsa/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/DakshSaini5/Java-Dsa/tree/master/0678-valid-parenthesis-string) |
@@ -381,6 +384,7 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/DakshSaini5/Java-Dsa/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/DakshSaini5/Java-Dsa/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/DakshSaini5/Java-Dsa/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/DakshSaini5/Java-Dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 <!---LeetCode Topics End-->
