@@ -256,6 +256,7 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 | [0020-valid-parentheses](https://github.com/DakshSaini5/Java-Dsa/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/DakshSaini5/Java-Dsa/tree/master/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/DakshSaini5/Java-Dsa/tree/master/0058-length-of-last-word) |
+| [0071-simplify-path](https://github.com/DakshSaini5/Java-Dsa/tree/master/0071-simplify-path) |
 | [0151-reverse-words-in-a-string](https://github.com/DakshSaini5/Java-Dsa/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/DakshSaini5/Java-Dsa/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/DakshSaini5/Java-Dsa/tree/master/0242-valid-anagram) |
@@ -342,6 +343,7 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 | ------- |
 | [0020-valid-parentheses](https://github.com/DakshSaini5/Java-Dsa/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/DakshSaini5/Java-Dsa/tree/master/0032-longest-valid-parentheses) |
+| [0071-simplify-path](https://github.com/DakshSaini5/Java-Dsa/tree/master/0071-simplify-path) |
 | [0143-reorder-list](https://github.com/DakshSaini5/Java-Dsa/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/DakshSaini5/Java-Dsa/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/DakshSaini5/Java-Dsa/tree/master/0678-valid-parenthesis-string) |
