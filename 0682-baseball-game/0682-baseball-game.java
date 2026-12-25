@@ -29,8 +29,8 @@ class Solution {
 
         int sum = 0;
 
-        while(!st.isEmpty()) {
-            sum += st.pop();
+        for(int num : st){
+            sum = sum + num;
         }
 
         return sum;
