@@ -75,6 +75,7 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 | [0540-single-element-in-a-sorted-array](https://github.com/DakshSaini5/Java-Dsa/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/DakshSaini5/Java-Dsa/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/DakshSaini5/Java-Dsa/tree/master/0645-set-mismatch) |
+| [0682-baseball-game](https://github.com/DakshSaini5/Java-Dsa/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/DakshSaini5/Java-Dsa/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/DakshSaini5/Java-Dsa/tree/master/0724-find-pivot-index) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/DakshSaini5/Java-Dsa/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -133,6 +134,7 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/DakshSaini5/Java-Dsa/tree/master/0054-spiral-matrix) |
+| [0682-baseball-game](https://github.com/DakshSaini5/Java-Dsa/tree/master/0682-baseball-game) |
 | [1929-concatenation-of-array](https://github.com/DakshSaini5/Java-Dsa/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/DakshSaini5/Java-Dsa/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Prefix Sum
@@ -347,6 +349,7 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 | [0143-reorder-list](https://github.com/DakshSaini5/Java-Dsa/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/DakshSaini5/Java-Dsa/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/DakshSaini5/Java-Dsa/tree/master/0678-valid-parenthesis-string) |
+| [0682-baseball-game](https://github.com/DakshSaini5/Java-Dsa/tree/master/0682-baseball-game) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/DakshSaini5/Java-Dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/DakshSaini5/Java-Dsa/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/DakshSaini5/Java-Dsa/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
