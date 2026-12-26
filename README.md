@@ -78,6 +78,7 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 | [0682-baseball-game](https://github.com/DakshSaini5/Java-Dsa/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/DakshSaini5/Java-Dsa/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/DakshSaini5/Java-Dsa/tree/master/0724-find-pivot-index) |
+| [0739-daily-temperatures](https://github.com/DakshSaini5/Java-Dsa/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/DakshSaini5/Java-Dsa/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0912-sort-an-array](https://github.com/DakshSaini5/Java-Dsa/tree/master/0912-sort-an-array) |
 | [0930-binary-subarrays-with-sum](https://github.com/DakshSaini5/Java-Dsa/tree/master/0930-binary-subarrays-with-sum) |
@@ -350,6 +351,7 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 | [0234-palindrome-linked-list](https://github.com/DakshSaini5/Java-Dsa/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/DakshSaini5/Java-Dsa/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/DakshSaini5/Java-Dsa/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/DakshSaini5/Java-Dsa/tree/master/0739-daily-temperatures) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/DakshSaini5/Java-Dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/DakshSaini5/Java-Dsa/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/DakshSaini5/Java-Dsa/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -392,4 +394,8 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 | [0032-longest-valid-parentheses](https://github.com/DakshSaini5/Java-Dsa/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/DakshSaini5/Java-Dsa/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/DakshSaini5/Java-Dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/DakshSaini5/Java-Dsa/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
