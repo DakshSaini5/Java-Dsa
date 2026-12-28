@@ -11,31 +11,59 @@
 class Solution {
     public int[] nextLargerNodes(ListNode head) {
 
-        ListNode temp = head;
-        int n = 0;
+        List<Integer> values = new ArrayList<>();
 
-        while(temp != null){
-            n++;
-            temp = temp.next;
+        // Step 1: Store linked list values in an ArrayList
+        while (head != null) {
+            values.add(head.val);
+            head = head.next;
         }
 
-        int [] answer = new int[n];
-        temp = head;
-        int i = 0;
+        int n = values.size();
 
-        while(temp !=null){
-            ListNode current = temp.next;
+        // Step 2: Create answer array
+        int[] answer = new int[n];
 
-            while(current != null){
-                if(temp.val < current.val){
-                    answer[i] = current.val;
-                    break;
-                }
-                current = current.next;
+        Deque<Integer> st = new ArrayDeque<>();
+        
+        for(int i = 0; i < n; i++){
+            
+            while(!st.isEmpty() && values.get(i) > values.get(st.peek())) {
+                int index= st.pop();
+                answer[index] = values.get(i);
             }
-            temp = temp.next;
-            i++;
+            st.push(i);
         }
         return answer;
+
     }
 }
+
+//         ListNode temp = head;
+//         int n = 0;
+
+//         while(temp != null){
+//             n++;
+//             temp = temp.next;
+//         }
+
+//         int [] answer = new int[n];
+//         temp = head;
+//         int i = 0;
+
+//         while(temp !=null){
+//             ListNode current = temp.next;
+
+//             while(current != null){
+//                 if(temp.val < current.val){
+//                     answer[i] = current.val;
+//                     break;
+//                 }
+//                 current = current.next;
+//             }
+//             temp = temp.next;
+//             i++;
+//         }
+//         return answer;
+//     }
+// }
