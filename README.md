@@ -265,6 +265,7 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 | [0205-isomorphic-strings](https://github.com/DakshSaini5/Java-Dsa/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/DakshSaini5/Java-Dsa/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/DakshSaini5/Java-Dsa/tree/master/0344-reverse-string) |
+| [0402-remove-k-digits](https://github.com/DakshSaini5/Java-Dsa/tree/master/0402-remove-k-digits) |
 | [0451-sort-characters-by-frequency](https://github.com/DakshSaini5/Java-Dsa/tree/master/0451-sort-characters-by-frequency) |
 | [0678-valid-parenthesis-string](https://github.com/DakshSaini5/Java-Dsa/tree/master/0678-valid-parenthesis-string) |
 | [0709-to-lower-case](https://github.com/DakshSaini5/Java-Dsa/tree/master/0709-to-lower-case) |
@@ -303,6 +304,7 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/DakshSaini5/Java-Dsa/tree/master/0011-container-with-most-water) |
+| [0402-remove-k-digits](https://github.com/DakshSaini5/Java-Dsa/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/DakshSaini5/Java-Dsa/tree/master/0410-split-array-largest-sum) |
 | [0678-valid-parenthesis-string](https://github.com/DakshSaini5/Java-Dsa/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/DakshSaini5/Java-Dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -350,6 +352,7 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 | [0071-simplify-path](https://github.com/DakshSaini5/Java-Dsa/tree/master/0071-simplify-path) |
 | [0143-reorder-list](https://github.com/DakshSaini5/Java-Dsa/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/DakshSaini5/Java-Dsa/tree/master/0234-palindrome-linked-list) |
+| [0402-remove-k-digits](https://github.com/DakshSaini5/Java-Dsa/tree/master/0402-remove-k-digits) |
 | [0678-valid-parenthesis-string](https://github.com/DakshSaini5/Java-Dsa/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/DakshSaini5/Java-Dsa/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/DakshSaini5/Java-Dsa/tree/master/0739-daily-temperatures) |
@@ -400,6 +403,7 @@ I will keep adding new topics, optimized solutions, and interview-level problems
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/DakshSaini5/Java-Dsa/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/DakshSaini5/Java-Dsa/tree/master/0739-daily-temperatures) |
 | [1019-next-greater-node-in-linked-list](https://github.com/DakshSaini5/Java-Dsa/tree/master/1019-next-greater-node-in-linked-list) |
 <!---LeetCode Topics End-->
